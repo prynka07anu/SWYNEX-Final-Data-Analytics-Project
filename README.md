@@ -1,24 +1,35 @@
-# SWYNEX-Data-Cleaning-Preparation
-Data Cleaning and Preparation using Python and Pandas on Titanic Dataset.
-## Project Overview
-This project focuses on Data Cleaning and Preparation using Python and Pandas on the Titanic Dataset.
+# SWYNEX – Final Data Analytics Project
 
-## Dataset
-The dataset used in this project is the Titanic dataset.
+## Project Overview
+This project is completed as part of the SWYNEX Data Analytics Internship. It includes data cleaning, exploratory data analysis, dashboard development and final project documentation.
+
+## Task 1 – Data Cleaning and Preparation
+- Dataset: Titanic
+- Tools: Python and Pandas
+- Handled missing values.
+- Cleaned and prepared the dataset.
+- Uploaded the cleaned dataset.
+
+## Task 2 – Exploratory Data Analysis
+- Dataset: Titanic
+- Performed exploratory data analysis.
+- Created graphs and visualizations.
+- Identified important patterns and insights.
+
+## Task 3 – Interactive Dashboard
+- Developed a Sales Performance Dashboard.
+- Analyzed car and fridge sales data.
+- Created visualizations using Power BI.
+
+## Task 4 – Final Data Analytics Project
+Combined and documented the completed internship tasks, including data cleaning, analysis, dashboard development and key learnings.
 
 ## Tools Used
 - Python
 - Pandas
-- Jupyter Notebook
-
-## Steps Performed
-- Data Loading
-- Data Cleaning
-- Handling Missing Values
-- Data Preparation
-
-## Output
-Cleaned dataset is uploaded as cleaned_titanic.csv.
+- Google Colab
+- Power BI
+- GitHub
 
 ## Conclusion
-This project demonstrates basic data cleaning and preparation techniques using Python and Pandas.
+This internship helped me gain practical experience in data cleaning, exploratory data analysis, data visualization and dashboard development.
